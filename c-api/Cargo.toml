@@ -1,6 +1,6 @@
 [package]
 name = "xyzcadrs-capi"
-version = "0.3.11"
+version = "0.4.0"
 edition = "2021"
 description = "C ABI for xyzcadrs (functional CAD renderer): render fields via C function pointers to STL/OBJ"
 

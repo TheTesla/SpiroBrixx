@@ -256,7 +256,7 @@ checksum = "7264e107f553ccae879d21fbea1d6724ac785e8c3bfc762137959b5802826ef3"
 
 [[package]]
 name = "xyzcadrs"
-version = "0.3.11"
+version = "0.4.0"
 dependencies = [
  "rayon",
  "thiserror",
@@ -264,7 +264,7 @@ dependencies = [
 
 [[package]]
 name = "xyzcadrs-py"
-version = "0.3.11"
+version = "0.4.0"
 dependencies = [
  "pyo3",
  "xyzcadrs",

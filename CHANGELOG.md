@@ -4,6 +4,23 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and the versioning aims at [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-11-06
+
+### Added
+
+- **Blender bridge** (`xyzcadrs.blender`): `render_to_blender(field, res,
+  params=(), ...)` renders a field straight into Blender objects — no STL
+  intermediate, no filesystem. `mesh_to_blender(mesh, ...)` converts an
+  existing `render()` result. Objects carry one material per material id
+  with the library's preview palette; `split_materials=True` creates one
+  object per material group; `objects_to_collection()` moves results into
+  their own collection. Verified headless in Blender 5.3 (flatpak):
+  watertight by per-face edge census (every edge used exactly twice),
+  vertex/polygon counts pinned to the parity table, palette colors as
+  specified.
+- Native `render()` accepts the `params` positional like
+  `render_and_save` (adaptation stays Python-side).
+
 ## [0.3.0] - 2026-10-27
 
 ### Added
