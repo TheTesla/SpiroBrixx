@@ -721,15 +721,15 @@ files = [
 
 [[package]]
 name = "xyzcadrs"
-version = "0.3.8"
+version = "0.4.1"
 description = "Functional/implicit CAD in Rust: render f(x,y,z) material fields to watertight STL and colored OBJ. Python bindings with numba njit field support."
 optional = false
 python-versions = ">=3.9"
 files = [
-    {file = "xyzcadrs-0.3.8-cp39-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:99794055216b5c9523ed032ce64de271c102030a2b200531ad74608fdb466ec1"},
+    {file = "xyzcadrs-0.4.1-cp39-abi3-manylinux_2_34_x86_64.whl", hash = "sha256:ae08897965a61ce50e7faa0f4369d649c4efef54925a2918b97584c8f083632d"},
 ]
 
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.11"
-content-hash = "7986611af4962b3e90a0d3706e6fe4d56e186203720ce5d59085f8d7a631af61"
+content-hash = "d323c6fb0b4d1ec027726ea34f6048adb3a3c588d33a4c6e7e809352ec0e6bb0"
